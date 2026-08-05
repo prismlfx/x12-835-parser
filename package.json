@@ -1,0 +1,37 @@
+{
+  "name": "x12-835-parser",
+  "version": "1.0.0",
+  "description": "Zero-dependency X12 835 healthcare remittance parser with CARC denial rollups. Runs in the browser so PHI never leaves the client.",
+  "type": "module",
+  "main": "src/index.ts",
+  "files": [
+    "src",
+    "examples",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types tests/parse835.test.ts",
+    "demo": "node --experimental-strip-types examples/demo.ts"
+  },
+  "keywords": [
+    "x12",
+    "835",
+    "edi",
+    "healthcare",
+    "remittance",
+    "carc",
+    "denial-management",
+    "hipaa",
+    "phi"
+  ],
+  "author": "Christian Hayes",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prismlfx/x12-835-parser.git"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
